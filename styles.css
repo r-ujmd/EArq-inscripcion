@@ -283,6 +283,7 @@ a.tarjeta-enlace { text-decoration: none; color: inherit; display: block; }
   box-shadow: var(--sombra);
 }
 .alerta strong { display: block; margin-bottom: 4px; color: var(--azul-navy); }
+.alerta p strong { display: inline; margin-bottom: 0; } /* negritas dentro del texto, sin salto de línea */
 .alerta p { font-size: 0.94rem; color: var(--texto-suave); }
 .alerta-amarilla { border-color: var(--amarillo); }
 .alerta-gris { border-color: var(--celeste); }
