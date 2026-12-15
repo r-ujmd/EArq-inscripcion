@@ -62,7 +62,7 @@ window.CICLO = {
     {
       tipo: 'gris',
       titulo: 'Luminotecnia (LTC0) y Ética y Legislación Profesional (ELP0)',
-      texto: 'Estarán habilitadas únicamente para estudiantes de la carrera de Arquitectura de Interiores.'
+      texto: 'Estarán habilitadas únicamente para estudiantes de la carrera de Arquitectura.'
     },
     {
       tipo: 'gris',
@@ -70,9 +70,9 @@ window.CICLO = {
       texto: 'La convocatoria a los cursos y prácticas será realizada una vez iniciado el ciclo, y estará dirigida a quienes hayan aprobado la asignatura PDP1. Estas prácticas no tienen costo para los estudiantes.'
     },
     {
-      tipo: 'gris',
-      titulo: 'Diseño del Portafolio Profesional (DPP0)',
-      texto: 'El grupo 1-4 es exclusivo para estudiantes de la carrera de Arquitectura de Interiores.'
+      tipo: 'amarilla',
+      titulo: 'Módulo de campo de Topografía Digital (TOD0)',
+      texto: 'El módulo de campo, identificado con la letra <strong>C</strong>, no puede chocar con asignaturas del mismo ciclo en tu inscripción. La UVirtual <strong>no advierte mediante alarma</strong> este choque, por lo que es responsabilidad del estudiante verificar esta situación.'
     },
     {
       tipo: 'amarilla',
