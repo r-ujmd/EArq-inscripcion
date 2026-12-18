@@ -11,23 +11,20 @@ window.CICLO = {
   // Número de ciclo tal como se muestra: "Fechas clave del ciclo 01-2027", "Ciclo 01-2027"…
   numero: '01-2027',
 
-  // ⚠ PENDIENTE 01-2027: "ultimaActualizacion", los enlaces y los avisos de asignaturas
-  //   siguen siendo los del ciclo 02-2026. Reemplázalos cuando estén listos.
-
-  // Fecha que aparece en "Última actualización" de la hoja interactiva de horarios
-  ultimaActualizacion: '8/7/2026',
+  // ⚠ PENDIENTE 01-2027: horarios, listado de asignaturas y hoja interactiva ya son del
+  //   ciclo 01-2027; los demás enlaces siguen siendo los del 02-2026.
 
   // Fecha límite para solicitar autorización de 3.ª matrícula (se usa dentro de oraciones)
   fechaLimite3aMatricula: 'miércoles 6 de enero',
 
   // Texto del botón principal de horarios en la portada
-  textoBotonHorarios: 'Ver horarios 2018/2023',
+  textoBotonHorarios: 'Ver Horarios de Clases',
 
   // ---------- Enlaces ----------
   enlaces: {
-    horarios:            'https://drive.google.com/open?id=1923eWimsNDPZbsRJVhP5gRsiucGjTOb5',
-    listadoAsignaturas:  'https://drive.google.com/open?id=1y3ivrCp_7fT7D3oIXPWiKIe9DtbUjibN',
-    hojaInteractiva:     'https://docs.google.com/spreadsheets/d/16tKmF9h26Kjmy846Naq4Z-XloA2qgfeH?rtpof=true&usp=drive_fs',
+    horarios:            'https://drive.google.com/open?id=1qaMRZR12JdJCKUFZvWbDBoctEM9auiLe&usp=drive_fs',
+    listadoAsignaturas:  'https://drive.google.com/open?id=1t2Uuog_Invw6b7O4jffSObskdjMVPjLo&usp=drive_fs',
+    hojaInteractiva:     'https://drive.google.com/open?id=1iJ84HushBEi65gPyCUO13xibg-6BR4n8&usp=drive_fs',
     calendarioAcademico: 'https://drive.google.com/open?id=1ztWR73ITUoLOF77Rh7TLZA5f2QSHo3m7',
     formato3aMatricula:  'https://docs.google.com/document/d/1ooplPmo3fWcnGAQLoOipXJLfIvERY1R8',
     plantillaHorario:    'https://docs.google.com/document/d/1C3xfEp7ahcFnmivXKQX4BlCA20AUCL06C6SOFeYF5bc/edit?usp=sharing',

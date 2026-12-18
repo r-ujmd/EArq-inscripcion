@@ -22,12 +22,11 @@ Sitio estático (HTML/CSS/JS puro, sin compilación) con la paleta cromática co
 Normalmente solo hay que editar **`ciclo.js`**:
 
 1. `numero` — p. ej. `'01'`. Se usa en “Fechas clave del ciclo…”, “Recomendaciones ciclo…”, la etiqueta de Recomendaciones, el pie y el título de la pestaña.
-2. `ultimaActualizacion` — fecha que aparece bajo la hoja interactiva de horarios.
-3. `fechaLimite3aMatricula` — fecha límite de la solicitud de 3.ª matrícula (aparece en la portada y en Recomendaciones).
-4. `fechas` — tarjetas de “Fechas clave” de la portada. Puedes agregar o quitar elementos.
-5. `enlaces` — todos los enlaces de Drive, Docs y el formulario de problemas.
-6. `avisosAsignaturas` — alertas de “Consideraciones de asignaturas” en Recomendaciones (`tipo: 'gris'` o `'amarilla'`).
-7. `textoBotonHorarios` — texto del botón amarillo de horarios en la portada.
+2. `fechaLimite3aMatricula` — fecha límite de la solicitud de 3.ª matrícula (aparece en la portada y en Recomendaciones).
+3. `fechas` — tarjetas de “Fechas clave” de la portada. Puedes agregar o quitar elementos.
+4. `enlaces` — todos los enlaces de Drive, Docs y el formulario de problemas.
+5. `avisosAsignaturas` — alertas de “Consideraciones de asignaturas” en Recomendaciones (`tipo: 'gris'` o `'amarilla'`).
+6. `textoBotonHorarios` — texto del botón amarillo de horarios en la portada.
 
 Los textos que no dependen del ciclo (instrucciones, FAQ, aclaraciones) siguen en su página HTML.
 

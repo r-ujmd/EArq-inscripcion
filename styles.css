@@ -544,17 +544,7 @@ a.tarjeta-enlace { text-decoration: none; color: inherit; display: block; }
   padding: 16px 20px;
   max-width: 620px;
 }
-.recurso-etiqueta {
-  background: var(--amarillo);
-  color: var(--azul-oxford);
-  font-weight: 700;
-  font-size: 0.72rem;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  padding: 3px 10px;
-  border-radius: 999px;
-}
-.hero .recurso-titulo { margin: 10px 0 4px; font-size: 0.98rem; }
+.hero .recurso-titulo { margin: 0 0 4px; font-size: 0.98rem; }
 .hero .recurso-titulo a { color: var(--amarillo); font-weight: 700; }
 .hero .recurso-nota { color: var(--texto-sobre-oscuro); font-size: 0.85rem; margin: 0; }
 
