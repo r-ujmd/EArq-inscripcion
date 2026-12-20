@@ -1,0 +1,165 @@
+carrera,ciclo,correlativo,materia,nombre_materia,seccion,grupo,cod_docente,h_lunes,h_martes,h_miercoles,h_jueves,h_viernes,h_sabado
+ARQ,I,101,DBA1,Dibujo Arquitectónico 1,1,1,d62,0,0,0,0,4,1
+ARQ,I,102,DBA1,Dibujo Arquitectónico 1,1,2,d62,0,0,0,0,0,5
+ARQ,I,103,DBA1,Dibujo Arquitectónico 1,1,3,d5,1,4,0,0,0,0
+ARQ,I,104,DBA1,Dibujo Arquitectónico 1,1,4,d5,1,0,4,0,0,0
+ARQ,I,105,FAP0,Física Aplicada,1,1,d13,2,1,2,0,0,0
+ARQ,I,106,FAP0,Física Aplicada,1,2,d13,0,5,0,0,0,0
+ARQ,I,107,FAP0,Física Aplicada,1,3,d13,0,5,0,0,0,0
+ARQ,I,108,FAP0,Física Aplicada,1,4,d13,0,1,0,4,0,0
+ARQ,I,109,MAT0,Matemáticas,1,1,d19,3,2,0,0,0,0
+ARQ,I,110,MAT0,Matemáticas,1,2,d3,2,0,2,0,0,1
+ARQ,I,111,MAT0,Matemáticas,1,3,d3,2,0,2,0,0,1
+ARQ,I,112,MAT0,Matemáticas,1,4,d19,0,0,1,0,0,4
+ARQ,I,113,MIR0,Métodos de Investigación y Redacción,1,1,d55,0,0,0,4,0,0
+ARQ,I,114,MIR0,Métodos de Investigación y Redacción,1,2,d55,0,0,0,0,2,2
+ARQ,I,115,MIR0,Métodos de Investigación y Redacción,1,3,d55,0,0,2,0,0,2
+ARQ,I,116,MIR0,Métodos de Investigación y Redacción,1,4,d51,0,0,2,0,2,0
+ARQ,I,117,PEC0,Pensamiento Creativo,1,1,d12,0,0,0,3,1,0
+ARQ,I,118,PEC0,Pensamiento Creativo,1,2,d12,0,0,0,1,3,0
+ARQ,I,119,PEC0,Pensamiento Creativo,1,3,d41,0,3,0,1,0,0
+ARQ,I,120,PEC0,Pensamiento Creativo,1,4,d11,3,0,0,0,0,1
+ARQ,I,121,SAR0,Sensibilidad Artística,1,1,d14,3,0,0,0,1,0
+ARQ,I,122,SAR0,Sensibilidad Artística,1,2,d14,0,0,3,0,1,0
+ARQ,I,123,SAR0,Sensibilidad Artística,1,3,d14,0,0,1,3,0,0
+ARQ,I,124,SAR0,Sensibilidad Artística,1,4,d22,0,3,1,0,0,0
+ARQ,III,125,CDE1,Criterios de Diseño Estructural 1,1,1,d16,2,2,0,0,1,0
+ARQ,III,126,CDE1,Criterios de Diseño Estructural 1,1,2,d16,2,2,0,0,1,0
+ARQ,III,127,CDE1,Criterios de Diseño Estructural 1,1,3,d17,2,0,2,0,0,1
+ARQ,III,128,COA1,Comunicación Arquitectónica 1,1,1,d35,0,4,0,0,0,0
+ARQ,III,129,COA1,Comunicación Arquitectónica 1,1,2,d35,0,0,0,3,1,0
+ARQ,III,130,COA1,Comunicación Arquitectónica 1,1,3,d5,3,0,0,0,1,0
+ARQ,III,131,CON2,Construcción 2,1,1,d1,3,0,0,0,0,1
+ARQ,III,132,CON2,Construcción 2,1,2,d1,4,0,0,0,0,0
+ARQ,III,133,CON2,Construcción 2,1,3,d1,0,3,0,0,1,0
+ARQ,III,134,DAC1,Dibujo Asistido por Computadora 1,1,1,d32,0,0,0,0,3,2
+ARQ,III,135,DAC1,Dibujo Asistido por Computadora 1,1,2,d32,0,0,3,0,0,2
+ARQ,III,136,DAC1,Dibujo Asistido por Computadora 1,1,3,d32,0,3,0,0,0,2
+ARQ,III,137,HAR2,Historia de la Arquitectura 2,1,1,d22,3,0,0,0,0,0
+ARQ,III,138,HAR2,Historia de la Arquitectura 2,1,2,d22,0,0,3,0,0,0
+ARQ,III,139,HAR2,Historia de la Arquitectura 2,1,3,d45,0,0,0,3,0,0
+ARQ,III,140,MDE0,Metodología del Diseño Espacial,1,1,d32,0,0,0,3,0,1
+ARQ,III,141,MDE0,Metodología del Diseño Espacial,1,2,d32,0,0,0,2,0,2
+ARQ,III,142,MDE0,Metodología del Diseño Espacial,1,3,d57,0,0,0,2,0,2
+ARQ,V,143,DIA2,Diseño Arquitectónico 2,1,1,d10,0,1,4,0,0,0
+ARQ,V,144,DIA2,Diseño Arquitectónico 2,1,2,d37,0,0,0,0,0,5
+ARQ,V,145,DIA2,Diseño Arquitectónico 2,1,3,d37,0,0,0,0,4,1
+ARQ,V,146,HAR4,Historia de la Arquitectura 4,1,1,d45,0,4,0,0,0,0
+ARQ,V,147,HAR4,Historia de la Arquitectura 4,1,2,d45,0,0,4,0,0,0
+ARQ,V,148,HAR4,Historia de la Arquitectura 4,1,3,d45,0,0,0,4,0,0
+ARQ,V,149,LTC0,Luminotecnia,1,1,d9,3,0,0,0,1,0
+ARQ,V,150,LTC0,Luminotecnia,1,2,d9,3,0,0,0,1,0
+ARQ,V,151,LTC0,Luminotecnia,1,3,d8,0,3,0,0,1,0
+ARQ,V,152,PDP1,Presentación Digital de Proyectos 1,1,1,d2,4,0,0,0,0,0
+ARQ,V,153,PDP1,Presentación Digital de Proyectos 1,1,2,d2,0,0,0,4,0,0
+ARQ,V,154,PDP1,Presentación Digital de Proyectos 1,1,3,d1,3,0,0,0,0,1
+ARQ,V,155,SUR0,Sociología Urbana,1,1,d29,0,4,0,0,0,0
+ARQ,V,156,SUR0,Sociología Urbana,1,2,d29,0,0,4,0,0,0
+ARQ,V,157,SUR0,Sociología Urbana,1,3,d29,0,0,0,4,0,0
+ARQ,V,158,TOD0,Topografía Digital,1,1,d28,0,0,3,0,2,0
+ARQ,V,159,TOD0,Topografía Digital,1,2,d28,2,0,0,3,0,0
+ARQ,V,160,TOD0,Topografía Digital,1,3,d28,0,0,0,0,5,0
+ARQ,VII,161,ABI0,Arquitectura Bioclimática,1,1,d50,0,0,0,3,1,0
+ARQ,VII,162,ABI0,Arquitectura Bioclimática,1,2,d50,0,0,3,0,1,0
+ARQ,VII,163,ABI0,Arquitectura Bioclimática,1,5,d7,3,0,0,0,0,1
+ARQ,VII,164,DIA4,Diseño Arquitectónico 4,1,1,d10,5,0,0,0,0,0
+ARQ,VII,165,DIA4,Diseño Arquitectónico 4,1,2,d34,0,3,0,0,2,0
+ARQ,VII,166,DIA4,Diseño Arquitectónico 4,1,3,d34,0,3,0,0,2,0
+ARQ,VII,167,DIA4,Diseño Arquitectónico 4,1,4,d12,4,0,0,0,0,1
+ARQ,VII,168,DIU0,Diseño Urbano,1,1,d40,0,4,1,0,0,0
+ARQ,VII,169,DIU0,Diseño Urbano,1,2,d40,0,0,1,4,0,0
+ARQ,VII,170,DIU0,Diseño Urbano,1,3,d37,0,4,0,0,0,1
+ARQ,VII,171,DIU0,Diseño Urbano,1,4,d37,0,0,0,0,4,1
+ARQ,VII,172,FOA0,Fotografía Arquitectónica,1,1,d18,3,0,0,0,0,0
+ARQ,VII,173,FOA0,Fotografía Arquitectónica,1,2,d18,0,0,3,0,0,0
+ARQ,VII,174,FOA0,Fotografía Arquitectónica,1,3,d18,0,0,0,0,3,0
+ARQ,VII,175,PAC0,Patrimonio Cultural,1,1,d26,2,0,0,0,2,0
+ARQ,VII,176,PAC0,Patrimonio Cultural,1,2,d26,0,0,2,0,0,2
+ARQ,VII,177,PAC0,Patrimonio Cultural,1,3,d27,4,0,0,0,0,0
+ARQ,VII,178,PAC0,Patrimonio Cultural,1,4,d27,0,0,4,0,0,0
+ARQ,VII,179,PLP0,Planificación de Obras y Programación,1,1,d49,0,4,0,0,0,0
+ARQ,VII,180,PLP0,Planificación de Obras y Programación,1,2,d49,0,0,0,4,0,0
+ARQ,VII,181,PLP0,Planificación de Obras y Programación,1,3,d49,0,0,0,0,0,4
+ARQ,VII,182,PLP0,Planificación de Obras y Programación,1,4,d4,0,0,0,4,0,0
+ARQ,IX,183,DII1,Diseño Integral 1,1,1,d53,0,0,3,0,0,2
+ARQ,IX,184,DII1,Diseño Integral 1,1,2,d42,0,1,0,4,0,0
+ARQ,IX,185,DII1,Diseño Integral 1,1,3,d42,0,1,0,0,0,4
+ARQ,IX,186,ELP0,Ética y Legislación Profesional,1,1,d29,4,0,0,0,0,0
+ARQ,IX,187,ELP0,Ética y Legislación Profesional,1,2,d31,0,0,0,0,4,0
+ARQ,IX,188,ELP0,Ética y Legislación Profesional,1,3,d31,4,0,0,0,0,0
+ARQ,IX,189,PES0,Planeación Estratégica,1,1,d15,5,0,0,0,0,0
+ARQ,IX,190,PES0,Planeación Estratégica,1,2,d15,0,5,0,0,0,0
+ARQ,III,191,DAC1,Dibujo Asistido por Computadora 1,1,7,d37,0,0,0,5,0,0
+ARQ,III,192,HAR2,Historia de la Arquitectura 2,1,7,d26,0,0,3,0,0,0
+ARI,I,301,DBA1,Dibujo Arquitectónico 1,1,5,d5,1,0,0,4,0,0
+ARI,I,302,DBA1,Dibujo Arquitectónico 1,1,6,d21,1,0,0,4,0,0
+ARI,I,303,DBA1,Dibujo Arquitectónico 1,1,7,d21,0,0,0,1,0,4
+ARI,I,304,FAP0,Física Aplicada,1,5,d13,0,1,0,4,0,0
+ARI,I,305,FAP0,Física Aplicada,1,6,d33,0,5,0,0,0,0
+ARI,I,306,FAP0,Física Aplicada,1,7,d33,0,5,0,0,0,0
+ARI,I,307,MAT0,Matemáticas,1,5,d19,0,0,1,0,0,4
+ARI,I,308,MAT0,Matemáticas,1,6,d3,0,2,0,2,1,0
+ARI,I,309,MAT0,Matemáticas,1,7,d19,5,0,0,0,0,0
+ARI,I,310,MIR0,Métodos de Investigación y Redacción,1,5,d51,0,0,0,2,0,2
+ARI,I,311,MIR0,Métodos de Investigación y Redacción,1,6,d51,0,0,0,0,2,2
+ARI,I,312,MIR0,Métodos de Investigación y Redacción,1,7,d30,2,2,0,0,0,0
+ARI,I,313,PEC0,Pensamiento Creativo,1,5,d7,0,3,0,0,0,1
+ARI,I,314,PEC0,Pensamiento Creativo,1,6,d11,0,3,0,0,1,0
+ARI,I,315,PEC0,Pensamiento Creativo,1,7,d15,0,0,0,4,0,0
+ARI,I,316,SAR0,Sensibilidad Artística,1,5,d22,0,0,0,4,0,0
+ARI,I,317,SAR0,Sensibilidad Artística,1,6,d54,0,0,1,0,0,3
+ARI,I,318,SAR0,Sensibilidad Artística,1,7,d61,0,0,0,1,0,3
+ARI,III,319,CDE1,Criterios de Diseño Estructural 1,1,4,d17,0,2,0,2,0,1
+ARI,III,320,CDE1,Criterios de Diseño Estructural 1,1,5,d33,0,0,4,0,0,1
+ARI,III,321,CDE1,Criterios de Diseño Estructural 1,1,6,d16,3,2,0,0,0,0
+ARI,III,322,CDE1,Criterios de Diseño Estructural 1,1,7,d16,3,2,0,0,0,0
+ARI,III,323,COA1,Comunicación Arquitectónica 1,1,4,d36,0,3,1,0,0,0
+ARI,III,324,COA1,Comunicación Arquitectónica 1,1,5,d36,0,0,0,3,0,1
+ARI,III,325,CON2,Construcción 2,1,4,d1,0,3,1,0,0,0
+ARI,III,326,CON2,Construcción 2,1,5,d4,4,0,0,0,0,0
+ARI,III,327,CON2,Construcción 2,1,6,d33,0,0,1,0,3,0
+ARI,III,328,DAC1,Dibujo Asistido por Computadora 1,1,4,d4,0,4,0,0,0,1
+ARI,III,329,DAC1,Dibujo Asistido por Computadora 1,1,5,d4,0,0,5,0,0,0
+ARI,III,330,DAC1,Dibujo Asistido por Computadora 1,1,6,d56,0,0,0,5,0,0
+ARI,III,331,HAR2,Historia de la Arquitectura 2,1,4,d46,0,3,0,0,0,0
+ARI,III,332,HAR2,Historia de la Arquitectura 2,1,5,d46,0,0,0,3,0,0
+ARI,III,333,HAR2,Historia de la Arquitectura 2,1,6,d45,0,0,3,0,0,0
+ARI,III,334,MDE0,Metodología del Diseño Espacial,1,4,d12,0,0,0,4,0,0
+ARI,III,335,MDE0,Metodología del Diseño Espacial,1,5,d12,2,0,0,0,1,1
+ARI,V,336,COI0,Construcción Interior,1,1,d52,0,0,4,0,0,0
+ARI,III,337,MDE0,Metodología del Diseño Espacial,1,6,d52,0,0,2,0,0,2
+ARI,V,338,COI0,Construcción Interior,1,2,d52,0,0,4,0,0,0
+ARI,V,339,DILU,Diseño de Iluminación,1,1,d8,3,0,0,0,0,1
+ARI,V,340,DILU,Diseño de Iluminación,1,2,d20,1,0,0,3,0,0
+ARI,V,341,DILU,Diseño de Iluminación,1,3,d57,0,0,0,3,0,1
+ARI,V,342,DIN1,Diseño de Interiores 1,1,1,d44,0,1,0,0,0,4
+ARI,V,343,DIN1,Diseño de Interiores 1,1,2,d24,1,4,0,0,0,0
+ARI,V,344,HAI0,Historia del Interiorismo,1,1,d47,0,4,0,0,0,0
+ARI,V,345,HAI0,Historia del Interiorismo,1,2,d47,0,0,4,0,0,0
+ARI,V,346,PDP1,Presentación Digital de Proyectos 1,1,4,d1,0,0,0,0,3,1
+ARI,V,347,PDP1,Presentación Digital de Proyectos 1,1,5,d2,0,4,0,0,0,0
+ARI,V,348,PSA0,Psicología Ambiental,1,1,d25,4,0,0,0,0,0
+ARI,V,349,PSA0,Psicología Ambiental,1,2,d25,4,0,0,0,0,0
+ARI,VII,350,ABI0,Arquitectura Bioclimática,1,3,d50,0,0,3,0,1,0
+ARI,VII,351,ABI0,Arquitectura Bioclimática,1,4,d50,0,0,3,0,1,0
+ARI,VII,352,ADP0,Administración de Proyectos,1,1,d23,4,0,0,0,0,0
+ARI,VII,353,ADP0,Administración de Proyectos,1,2,d23,0,0,0,0,4,0
+ARI,VII,354,COM0,Construcción del Mueble,1,1,d35,0,3,0,1,0,0
+ARI,VII,355,COM0,Construcción del Mueble,1,2,d35,0,0,3,1,0,0
+ARI,VII,356,COM0,Construcción del Mueble,1,3,d43,0,1,3,0,0,0
+ARI,VII,357,DIN3,Diseño de Interiores 3,1,1,d38,0,4,0,0,1,0
+ARI,VII,358,DIN3,Diseño de Interiores 3,1,2,d63,0,0,0,0,0,5
+ARI,VII,359,DIN3,Diseño de Interiores 3,1,3,d48,0,1,0,0,0,4
+ARI,VII,360,FEI0,Fotografía de espacios Interiores ,1,1,d60,0,0,0,3,0,0
+ARI,VII,361,FEI0,Fotografía de espacios Interiores ,1,4,d6,3,0,0,0,0,0
+ARI,VII,362,FEI0,Fotografía de espacios Interiores ,1,5,d60,0,0,0,0,3,0
+ARI,VII,363,REB0,Restauración de Bienes Culturales,1,1,d26,0,4,0,1,0,0
+ARI,VII,364,REB0,Restauración de Bienes Culturales,1,2,d39,0,4,0,1,0,0
+ARI,VII,365,REB0,Restauración de Bienes Culturales,1,3,d39,0,0,0,4,1,0
+ARI,IX,366,AQM0,Arquitectura Móvil,1,1,d58,0,0,0,3,1,0
+ARI,IX,367,AQM0,Arquitectura Móvil,1,2,d62,0,0,0,0,4,0
+ARI,IX,368,DAI1,Diseño Arquitectónico de Interiores 1,1,1,d59,0,0,0,5,0,0
+ARI,IX,369,DAI1,Diseño Arquitectónico de Interiores 1,1,2,d15,5,0,0,0,0,0
+ARI,IX,370,PES0,Planeación Estratégica,1,3,d23,0,3,0,0,0,2
+ARI,III,371,COA1,Comunicación Arquitectónica 1,1,6,d5,1,0,0,0,3,0
+ARI,III,372,CON2,Construcción 2,1,7,d4,0,1,0,0,3,0

@@ -1,0 +1,31 @@
+/* Armador de horarios. Usa los colores y fuentes de ../styles.css */
+.sga { color: var(--azul-navy); margin-top: 32px; }
+.sga-paso { margin-bottom: 24px; }
+.sga-paso h2 { font-size: 1.1rem; margin: 0 0 10px; }
+.sga-ops { display: flex; flex-wrap: wrap; gap: 10px; }
+.sga-op, .sga-copiar {
+  font: inherit; font-weight: 500; cursor: pointer; min-height: 44px; padding: 8px 18px;
+  border: 1px solid var(--azul-neon); border-radius: 50px; background: #fff; color: var(--azul-neon);
+}
+.sga-op:hover, .sga-copiar:hover { background: var(--celeste-suave); }
+.sga-op[aria-pressed="true"] { background: var(--azul-neon); color: #fff; }
+.sga button:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 2px; }
+.sga-msg { margin: 8px 0 20px; font-weight: 500; }
+.sga-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(400px, 100%), 1fr)); gap: 20px; }
+.sga-card { min-width: 0; display: flex; flex-direction: column; border: 1px solid var(--borde); border-radius: 12px; padding: 18px; background: #fff; }
+.sga-card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+.sga-card ul { list-style: none; margin: 0; padding: 0; }
+.sga-card .sga-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; font-size: 0.82rem; }
+.sga-tags li { padding: 3px 10px; border-radius: 50px; background: var(--celeste-suave); }
+.sga-tags .sga-cumple { background: #dff3e6; color: #14532d; font-weight: 700; }
+.sga-tags .sga-casi { background: #fff0c9; color: #5c4200; font-weight: 700; }
+.sga-malla { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 0.7rem; margin-bottom: 14px; }
+.sga-malla th { font-weight: 500; padding: 2px; color: var(--texto); }
+.sga-malla td { height: 21px; border: 1px solid var(--borde); text-align: center; overflow: hidden; font-weight: 700; }
+.sga-malla .sga-clase { color: #fff; }
+.sga-malla .sga-np { outline: 1px dashed currentColor; outline-offset: -2px; background: #fff; }
+.sga-grupos li { border-left: 4px solid; padding: 0 0 0 10px; margin-bottom: 10px; font-size: 0.88rem; line-height: 1.4; }
+.sga-grupos b, .sga-grupos span { display: block; }
+.sga-grupos .sga-hor { color: var(--texto); font-size: 0.82rem; }
+.sga-copiar { margin-top: auto; align-self: flex-start; }
+.sga-nota { margin-top: 24px; font-size: 0.85rem; color: var(--texto); }

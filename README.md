@@ -30,6 +30,23 @@ Normalmente solo hay que editar **`ciclo.js`**:
 
 Los textos que no dependen del ciclo (instrucciones, FAQ, aclaraciones) siguen en su página HTML.
 
+## Armador de horarios
+
+`armador.html` carga la microapp de la carpeta `armador/`. Para actualizar sus datos en un ciclo nuevo:
+
+1. Exporta del Excel `slots`, `grupos`, `cupos`, `asignaturas_arq` y `asignaturas_ari` como CSV UTF-8 en una carpeta **fuera** de este repositorio.
+2. Corre `python armador/preparar_datos.py "C:/ruta/a/esa/carpeta"`.
+3. Actualiza o vacía `validacion` en `armador/config.json` (conteos esperados; si no cuadran, se avisa en la consola del navegador).
+
+El estudiante solo elige carrera, ciclo y preferencia. Lo demás se ajusta en `armador/config.json`:
+
+- `opciones.cantidad`: cuántas opciones se muestran.
+- `opciones.margen`: horas de clase extra fuera de la preferencia que se toleran cuando hay pocas opciones que la cumplan.
+- `opciones.repetir`: qué tanto se evita repetir los mismos grupos entre opciones (más alto = más variedad).
+- `pesos` y `malla`: criterios de la Escuela para ordenar las opciones (más peso = se evita más).
+
+⚠ **No copies los CSV originales a `armador/data/`**: este repositorio es público y `grupos.csv` incluye `valor_hora` y los nombres de docentes. El script publica solo las columnas necesarias.
+
 ## Encabezado y pie
 
 Cada página solo incluye `<sitio-encabezado activo="…"></sitio-encabezado>` y `<sitio-pie></sitio-pie>`; el contenido real está en `plantilla.js`. Para cambiar el menú, el correo de contacto o los enlaces del pie, edita ese archivo una sola vez.

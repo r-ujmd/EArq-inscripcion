@@ -1,0 +1,54 @@
+CODIGO,ASIGNATURA,CICLO
+SAR0,Sensibilidad Artística,I
+DBA1,Dibujo Arquitectónico 1,I
+PEC0,Pensamiento Creativo,I
+FAP0,Física Aplicada,I
+MAT0,Matemáticas,I
+MIR0,Métodos de Investigación y Redacción,I
+GED0,Geometría del Espacio,II
+DBA2,Dibujo Arquitectónico 2,II
+FDI0,Fundamentos del Diseño,II
+CEST,Comportamiento Estructural,II
+CON1,Construcción 1,II
+HAR1,Historia de la Arquitectura 1,II
+COA1,Comunicación Arquitectónica 1,III
+DAC1,Dibujo Asistido por Computadora 1,III
+MDE0,Metodología del Diseño Espacial,III
+CDE1,Criterios de Diseño Estructural 1,III
+CON2,Construcción 2,III
+HAR2,Historia de la Arquitectura 2,III
+COA2,Comunicación Arquitectónica 2,IV
+DAC2,Dibujo Asistido por Computadora 2,IV
+DIA1,Diseño Arquitectónico 1,IV
+CDE2,Criterios de Diseño Estructural 2,IV
+CON3,Construcción 3,IV
+HAR3,Historia de la Arquitectura 3,IV
+PDP1,Presentación Digital de Proyectos 1,V
+SUR0,Sociología Urbana,V
+DIA2,Diseño Arquitectónico 2,V
+LTC0,Luminotecnia,V
+TOD0,Topografía Digital,V
+HAR4,Historia de la Arquitectura 4,V
+PDP2,Presentación Digital de Proyectos 2,VI
+PLU0,Planificación Urbana,VI
+DIA3,Diseño Arquitectónico 3,VI
+DIN0,Diseño de Interiores,VI
+COP0,Costos y Presupuestos,VI
+HAS0,Historia de la Arquitectura Salvadoreña,VI
+FOA0,Fotografía Arquitectónica,VII
+DIU0,Diseño Urbano,VII
+DIA4,Diseño Arquitectónico 4,VII
+ABI0,Arquitectura Bioclimática,VII
+PLP0,Planificación de Obras y Programación,VII
+PAC0,Patrimonio Cultural,VII
+DIV0,Diseño de Viviendas,VIII
+DIA5,Diseño Arquitectónico 5,VIII
+DIP0,Diseño de Paisaje,VIII
+LIC0,Licitaciones y Contratos,VIII
+PES0,Planeación Estratégica,IX
+DII1,Diseño Integral 1,IX
+ELP0,Ética y Legislación Profesional,IX
+PPR0,Proyección Profesional,X
+DII2,Diseño Integral 2,X
+DPP0,Diseño del Portafolio Profesional,X
+LFD0,Laboratorio de Fabricación Digital,V

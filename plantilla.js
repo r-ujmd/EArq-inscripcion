@@ -5,7 +5,7 @@
 
    · <sitio-encabezado activo="index"></sitio-encabezado>
        Se reemplaza por la barra de aviso + el header con el menú.
-       "activo" marca la página actual: index | recomendaciones | instrucciones | faq
+       "activo" marca la página actual: index | recomendaciones | instrucciones | armador | faq
    · <sitio-pie></sitio-pie>
        Se reemplaza por el footer + el botón flotante de correo.
 
@@ -24,6 +24,7 @@
     { id: 'index',           url: 'index.html',           menu: 'Inicio',          pie: 'Inicio' },
     { id: 'recomendaciones', url: 'recomendaciones.html', menu: 'Recomendaciones', pie: 'Recomendaciones ciclo <span data-ciclo="numero">' + C.numero + '</span>' },
     { id: 'instrucciones',   url: 'instrucciones.html',   menu: 'Instrucciones',   pie: 'Instrucciones en línea' },
+    { id: 'armador',         url: 'armador.html',         menu: 'Armador',         pie: 'Armador de horarios' },
     { id: 'faq',             url: 'faq.html',             menu: 'FAQ',             pie: 'Preguntas frecuentes' }
   ];
 

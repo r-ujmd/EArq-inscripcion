@@ -1,0 +1,9 @@
+{
+  "opciones": { "cantidad": 8, "margen": 4, "repetir": 12 },
+  "pesos": { "demanda": 0.35, "cupo": 0.25, "franja": 0.15, "docente": 0.15, "cambios": 0.10, "np": 0 },
+  "franja": { "antes": "07:10", "despues": "19:20", "sabado": true },
+  "cupo": { "cobBuena": 1.10, "cobMala": 0.90, "holguraRef": 10, "mezclaCobertura": 0.5 },
+  "malla": { "hueco": 4, "dia": 5, "diaUnaClase": 8, "bonusFlex": 6 },
+  "datos": { "ruta": "data/" },
+  "validacion": { "ARQ-V": 554, "ARQ-VII": 1897, "ARQ-IX": 27, "ARI-VII": 540, "ARI-IX": 12 }
+}
